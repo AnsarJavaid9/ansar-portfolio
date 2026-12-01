@@ -4,56 +4,6 @@ var isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
 
 document.addEventListener('DOMContentLoaded', function () {
 
-  // loading screen
-  var loader = document.getElementById('loader');
-
-  function hideLoader() {
-    loader.classList.add('hidden');
-    document.body.style.overflow = '';
-  }
-
-  window.addEventListener('load', function () {
-    setTimeout(hideLoader, 1500);
-  });
-
-  // in case the load event takes too long
-  setTimeout(function () {
-    if (!loader.classList.contains('hidden')) {
-      hideLoader();
-    }
-  }, 4000);
-
-
-  // custom cursor
-  var cursorDot = document.getElementById('cursorDot');
-  var cursorOutline = document.getElementById('cursorOutline');
-
-  if (cursorDot && cursorOutline) {
-    document.addEventListener('mousemove', function (e) {
-      cursorDot.style.left = e.clientX + 'px';
-      cursorDot.style.top = e.clientY + 'px';
-      cursorOutline.style.left = e.clientX + 'px';
-      cursorOutline.style.top = e.clientY + 'px';
-    });
-
-    var hoverItems = document.querySelectorAll('a, button, input, textarea, .skill-card, .service-card, .project-card');
-
-    hoverItems.forEach(function (item) {
-      item.addEventListener('mouseenter', function () {
-        cursorOutline.style.width = '60px';
-        cursorOutline.style.height = '60px';
-        cursorOutline.style.borderColor = 'var(--secondary)';
-      });
-
-      item.addEventListener('mouseleave', function () {
-        cursorOutline.style.width = '40px';
-        cursorOutline.style.height = '40px';
-        cursorOutline.style.borderColor = 'var(--primary)';
-      });
-    });
-  }
-
-
   // moving dots in the background
   var canvas = document.getElementById('particleCanvas');
 
@@ -235,7 +185,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var typedText = document.querySelector('.typed-text');
 
   if (typedText) {
-    var words = ['Web Developer', 'Frontend Developer', 'Backend Developer', 'WordPress Developer', 'Software Engineer'];
+    var words = ['Full-Stack Developer', 'PHP & Laravel Developer', 'Frontend Developer', 'Software Engineering Student'];
     var wordIndex = 0;
     var charIndex = 0;
     var deleting = false;
@@ -268,24 +218,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     type();
   }
-
-
-  // skill bars fill up when they come on screen
-  var skillBars = document.querySelectorAll('.skill-progress');
-
-  function fillSkillBars() {
-    skillBars.forEach(function (bar) {
-      var onScreen = bar.getBoundingClientRect().top < window.innerHeight - 50;
-      var empty = bar.style.width === '0px' || bar.style.width === '';
-
-      if (onScreen && empty) {
-        bar.style.width = bar.getAttribute('data-progress') + '%';
-      }
-    });
-  }
-
-  setTimeout(fillSkillBars, 500);
-  window.addEventListener('scroll', fillSkillBars);
 
 
   // effects for mouse only (not for phones)

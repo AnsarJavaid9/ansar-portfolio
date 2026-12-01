@@ -4,8 +4,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Muhammad Ansar Javaid - Professional Web Developer Portfolio">
-  <title>Muhammad Ansar Javaid | Web Developer</title>
+  <meta name="description" content="Muhammad Ansar Javaid - full-stack web developer (PHP, Laravel, MySQL) from Karachi. See my live projects.">
+  <title>Muhammad Ansar Javaid | Full-Stack Web Developer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- link preview (whatsapp, linkedin) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Muhammad Ansar Javaid | Full-Stack Web Developer">
+  <meta property="og:description" content="Full-stack web developer (PHP, Laravel, MySQL) from Karachi. See my live projects.">
+  <meta property="og:url" content="https://ansar-portfolio-delta-pink.vercel.app/">
+  <meta property="og:image" content="https://ansar-portfolio-delta-pink.vercel.app/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,25 +37,8 @@
 
 <body>
 
-  <!-- loading screen -->
-  <div id="loader" class="loader">
-    <div class="loader-content">
-      <div class="loader-code">
-        <span class="loader-bracket">&lt;</span>
-        <span class="loader-tag">code</span>
-        <span class="loader-bracket">&gt;</span>
-      </div>
-      <div class="loader-bar"></div>
-      <div class="loader-text">Loading<span class="loader-dots">...</span></div>
-    </div>
-  </div>
-
   <!-- background dots -->
   <canvas id="particleCanvas"></canvas>
-
-  <!-- custom cursor -->
-  <div class="cursor-dot" id="cursorDot"></div>
-  <div class="cursor-outline" id="cursorOutline"></div>
 
   <!-- navbar -->
   <nav class="navbar" id="navbar">
@@ -90,8 +82,8 @@
           <span class="typed-text"></span><span class="cursor-blink">|</span>
         </h2>
         <p class="hero-desc">
-          Passionate Web Developer crafting modern, responsive, and user-friendly digital experiences. Currently
-          pursuing Software Engineering to turn ideas into high quality code.
+          I build full-stack web apps with PHP, Laravel and MySQL, and clean, responsive frontends. Currently
+          studying Software Engineering at Aptech, Karachi.
         </p>
         <div class="hero-buttons">
           <a href="#projects" class="btn btn-primary">
@@ -160,13 +152,13 @@
         <div class="about-text" data-aos="fade-left" data-aos-delay="400">
           <h3>Building the Future, <span class="highlight">One Line of Code</span> at a Time</h3>
           <p>
-            I am <strong>Muhammad Ansar Javaid</strong>, a passionate Web Developer currently learning Software
-            Engineering at Aptech. I have a strong interest in creating modern, responsive, and user friendly websites.
+            I am <strong>Muhammad Ansar Javaid</strong>, a web developer studying Software Engineering at Aptech,
+            Karachi. I build full-stack web apps with PHP, Laravel and MySQL, and responsive frontends with HTML, CSS,
+            JavaScript and Bootstrap.
           </p>
           <p>
-            I work with frontend and backend technologies and continuously improve my development skills by building
-            real world projects. My goal is to become a professional software engineer and create high quality digital
-            solutions.
+            I learn by building real projects, like Inkwell (a team e-book platform) and Campus Coin (a student
+            budgeting platform). My goal is to grow into a professional software engineer.
           </p>
           <div class="about-info">
             <div class="info-item">
@@ -180,14 +172,14 @@
               <i class="fas fa-code"></i>
               <div>
                 <span class="info-label">Status</span>
-                <span class="info-value">Active Learner</span>
+                <span class="info-value">Open to opportunities</span>
               </div>
             </div>
             <div class="info-item">
               <i class="fas fa-map-pin"></i>
               <div>
                 <span class="info-label">Location</span>
-                <span class="info-value">Pakistan</span>
+                <span class="info-value">Karachi, Pakistan</span>
               </div>
             </div>
             <div class="info-item">
@@ -217,78 +209,38 @@
         <h2 class="section-title">Technical <span class="highlight">Stack</span></h2>
         <div class="section-divider"></div>
       </div>
-      <div class="skills-grid">
-        <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
-          <div class="skill-icon"><i class="fab fa-html5"></i></div>
-          <h3 class="skill-name">HTML5</h3>
-          <div class="skill-bar">
-            <div class="skill-progress" data-progress="60"></div>
+      <div class="skill-groups">
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="skill-group-title"><i class="fas fa-palette"></i> Frontend</h3>
+          <div class="skill-tags">
+            <span><i class="fab fa-html5"></i> HTML5</span>
+            <span><i class="fab fa-css3-alt"></i> CSS3</span>
+            <span><i class="fab fa-js"></i> JavaScript</span>
+            <span><i class="fab fa-bootstrap"></i> Bootstrap</span>
+            <span><i class="fas fa-wind"></i> Tailwind CSS</span>
           </div>
-          <span class="skill-percent">60%</span>
         </div>
-        <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
-          <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
-          <h3 class="skill-name">CSS3</h3>
-          <div class="skill-bar">
-            <div class="skill-progress" data-progress="55"></div>
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="skill-group-title"><i class="fas fa-server"></i> Backend</h3>
+          <div class="skill-tags">
+            <span><i class="fab fa-php"></i> PHP</span>
+            <span><i class="fab fa-laravel"></i> Laravel</span>
           </div>
-          <span class="skill-percent">55%</span>
         </div>
-        <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
-          <div class="skill-icon"><i class="fab fa-js"></i></div>
-          <h3 class="skill-name">JavaScript</h3>
-          <div class="skill-bar">
-            <div class="skill-progress" data-progress="25"></div>
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="300">
+          <h3 class="skill-group-title"><i class="fas fa-database"></i> Database</h3>
+          <div class="skill-tags">
+            <span><i class="fas fa-database"></i> MySQL</span>
           </div>
-          <span class="skill-percent">25%</span>
         </div>
-        <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
-          <div class="skill-icon"><i class="fas fa-database"></i></div>
-          <h3 class="skill-name">JSON</h3>
-          <div class="skill-bar">
-            <div class="skill-progress" data-progress="35"></div>
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="400">
+          <h3 class="skill-group-title"><i class="fas fa-screwdriver-wrench"></i> Tools</h3>
+          <div class="skill-tags">
+            <span><i class="fab fa-git-alt"></i> Git</span>
+            <span><i class="fab fa-github"></i> GitHub</span>
+            <span><i class="fas fa-code"></i> VS Code</span>
+            <span><i class="fas fa-server"></i> XAMPP</span>
           </div>
-          <span class="skill-percent">35%</span>
-        </div>
-        <div class="skill-card" data-aos="fade-up" data-aos-delay="500">
-          <div class="skill-icon"><i class="fab fa-bootstrap"></i></div>
-          <h3 class="skill-name">Bootstrap</h3>
-          <div class="skill-bar">
-            <div class="skill-progress" data-progress="45"></div>
-          </div>
-          <span class="skill-percent">45%</span>
-        </div>
-        <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
-          <div class="skill-icon"><i class="fab fa-php"></i></div>
-          <h3 class="skill-name">PHP</h3>
-          <div class="skill-bar">
-            <div class="skill-progress" data-progress="30"></div>
-          </div>
-          <span class="skill-percent">30%</span>
-        </div>
-        <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
-          <div class="skill-icon"><i class="fab fa-laravel"></i></div>
-          <h3 class="skill-name">Laravel</h3>
-          <div class="skill-bar">
-            <div class="skill-progress" data-progress="20"></div>
-          </div>
-          <span class="skill-percent">20%</span>
-        </div>
-        <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
-          <div class="skill-icon"><i class="fab fa-wordpress"></i></div>
-          <h3 class="skill-name">WordPress</h3>
-          <div class="skill-bar">
-            <div class="skill-progress" data-progress="35"></div>
-          </div>
-          <span class="skill-percent">35%</span>
-        </div>
-        <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
-          <div class="skill-icon"><i class="fas fa-database"></i></div>
-          <h3 class="skill-name">MySQL</h3>
-          <div class="skill-bar">
-            <div class="skill-progress" data-progress="30"></div>
-          </div>
-          <span class="skill-percent">30%</span>
         </div>
       </div>
     </div>
@@ -301,23 +253,23 @@
       <div class="tech-item"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
       <div class="tech-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
       <div class="tech-item"><i class="fab fa-bootstrap"></i><span>Bootstrap</span></div>
+      <div class="tech-item"><i class="fas fa-wind"></i><span>Tailwind</span></div>
       <div class="tech-item"><i class="fab fa-php"></i><span>PHP</span></div>
       <div class="tech-item"><i class="fab fa-laravel"></i><span>Laravel</span></div>
-      <div class="tech-item"><i class="fab fa-wordpress"></i><span>WordPress</span></div>
       <div class="tech-item"><i class="fas fa-database"></i><span>MySQL</span></div>
-      <div class="tech-item"><i class="fas fa-database"></i><span>JSON</span></div>
-      <div class="tech-item"><i class="fab fa-css3-alt"></i><span>Tailwind</span></div>
+      <div class="tech-item"><i class="fab fa-git-alt"></i><span>Git</span></div>
+      <div class="tech-item"><i class="fab fa-github"></i><span>GitHub</span></div>
       <!-- same list again so the loop looks smooth -->
       <div class="tech-item"><i class="fab fa-html5"></i><span>HTML5</span></div>
       <div class="tech-item"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
       <div class="tech-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
       <div class="tech-item"><i class="fab fa-bootstrap"></i><span>Bootstrap</span></div>
+      <div class="tech-item"><i class="fas fa-wind"></i><span>Tailwind</span></div>
       <div class="tech-item"><i class="fab fa-php"></i><span>PHP</span></div>
       <div class="tech-item"><i class="fab fa-laravel"></i><span>Laravel</span></div>
-      <div class="tech-item"><i class="fab fa-wordpress"></i><span>WordPress</span></div>
       <div class="tech-item"><i class="fas fa-database"></i><span>MySQL</span></div>
-      <div class="tech-item"><i class="fas fa-database"></i><span>JSON</span></div>
-      <div class="tech-item"><i class="fab fa-css3-alt"></i><span>Tailwind</span></div>
+      <div class="tech-item"><i class="fab fa-git-alt"></i><span>Git</span></div>
+      <div class="tech-item"><i class="fab fa-github"></i><span>GitHub</span></div>
     </div>
   </div>
 
@@ -347,7 +299,7 @@
           </div>
           <div class="project-info">
             <h3 class="project-name">Inkwell</h3>
-            <p class="project-desc">Multi-role full-stack web app with Admin, Publisher, and User dashboards. Includes book purchasing (PDF, Hard Copy, CD), a literary competition module, and secure PDF access control.</p>
+            <p class="project-desc">Online e-book platform built by a team of 5. My part: the Admin, Publisher and User dashboards, with login and user roles.</p>
             <div class="project-tech">
               <span>PHP</span>
               <span>MySQL</span>
@@ -360,14 +312,14 @@
             <img src="images/project-campuscoin.jpg" alt="Campus Coin budgeting platform home page" class="project-img" loading="lazy">
             <div class="project-overlay">
               <div class="project-links">
-                <a href="https://sfc-algorithmavengers.oespk.com/" class="project-link" target="_blank" rel="noopener" aria-label="Open Campus Coin"><i
+                <a href="https://sfc-algorithmavengers.infinityfree.me/" class="project-link" target="_blank" rel="noopener" aria-label="Open Campus Coin"><i
                     class="fas fa-external-link-alt"></i></a>
               </div>
             </div>
           </div>
           <div class="project-info">
             <h3 class="project-name">Campus Coin</h3>
-            <p class="project-desc">Student budgeting platform to log income and expenses, set category budgets with alerts, export reports as PDF, and get saving tips. Includes CSV import and an admin panel.</p>
+            <p class="project-desc">Student budgeting platform built by a team of 5 for the TechWiz 7 competition: track income and expenses, set budgets and get saving tips. My part: the backend.</p>
             <div class="project-tech">
               <span>Laravel</span>
               <span>Blade</span>
@@ -475,12 +427,12 @@
             <div class="service-icon"><i class="fas fa-globe"></i></div>
           </div>
           <h3 class="service-title">Website Development</h3>
-          <p class="service-desc">Full custom website development from scratch using modern technologies with responsive
-            design and clean code architecture.</p>
+          <p class="service-desc">Complete websites built from scratch with responsive design, clean code and live
+            deployment.</p>
           <ul class="service-list">
             <li><i class="fas fa-check"></i> Responsive Design</li>
-            <li><i class="fas fa-check"></i> Fast Performance</li>
-            <li><i class="fas fa-check"></i> SEO Friendly</li>
+            <li><i class="fas fa-check"></i> Clean Code</li>
+            <li><i class="fas fa-check"></i> Live Hosting</li>
           </ul>
         </div>
         <div class="service-card tilt-card" data-aos="flip-left" data-aos-delay="200">
@@ -488,12 +440,12 @@
             <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
           </div>
           <h3 class="service-title">Frontend Development</h3>
-          <p class="service-desc">Beautiful and interactive UI development with HTML5, CSS3, JavaScript, Bootstrap and
-            modern frameworks.</p>
+          <p class="service-desc">Responsive, interactive user interfaces with HTML5, CSS3, JavaScript, Bootstrap and
+            Tailwind CSS.</p>
           <ul class="service-list">
-            <li><i class="fas fa-check"></i> UI/UX Design</li>
+            <li><i class="fas fa-check"></i> Interactive UI</li>
             <li><i class="fas fa-check"></i> Animations</li>
-            <li><i class="fas fa-check"></i> Cross Browser</li>
+            <li><i class="fas fa-check"></i> Dashboards</li>
           </ul>
         </div>
         <div class="service-card tilt-card" data-aos="flip-left" data-aos-delay="300">
@@ -501,25 +453,12 @@
             <div class="service-icon"><i class="fas fa-database"></i></div>
           </div>
           <h3 class="service-title">Backend Development</h3>
-          <p class="service-desc">Server-side development with PHP and Laravel, database management, and API
-            integration.</p>
+          <p class="service-desc">Server-side development with PHP and Laravel, MySQL database design, and secure
+            login with user roles.</p>
           <ul class="service-list">
             <li><i class="fas fa-check"></i> PHP & Laravel</li>
-            <li><i class="fas fa-check"></i> Database Design</li>
-            <li><i class="fas fa-check"></i> REST APIs</li>
-          </ul>
-        </div>
-        <div class="service-card tilt-card" data-aos="flip-left" data-aos-delay="400">
-          <div class="service-icon-wrapper">
-            <div class="service-icon"><i class="fab fa-wordpress"></i></div>
-          </div>
-          <h3 class="service-title">WordPress Development</h3>
-          <p class="service-desc">Custom WordPress themes, plugin customization, Elementor pages, and full CMS
-            solutions.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check"></i> Theme Customization</li>
-            <li><i class="fas fa-check"></i> Elementor</li>
-            <li><i class="fas fa-check"></i> CMS Setup</li>
+            <li><i class="fas fa-check"></i> MySQL Database</li>
+            <li><i class="fas fa-check"></i> Login &amp; User Roles</li>
           </ul>
         </div>
       </div>
@@ -601,8 +540,7 @@
             <span class="logo-text">Ansar</span>
             <span class="logo-bracket">/&gt;</span>
           </a>
-          <p>Web Developer passionate about building modern digital experiences. Currently learning Software Engineering
-            at Aptech.</p>
+          <p>Full-stack web developer from Karachi. Currently studying Software Engineering at Aptech.</p>
         </div>
         <div class="footer-links">
           <h4>Quick Links</h4>
@@ -621,7 +559,6 @@
             <li><a href="#services">Web Development</a></li>
             <li><a href="#services">Frontend</a></li>
             <li><a href="#services">Backend</a></li>
-            <li><a href="#services">WordPress</a></li>
           </ul>
         </div>
         <div class="footer-social">
